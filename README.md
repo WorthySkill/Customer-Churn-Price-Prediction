@@ -33,3 +33,5 @@ An end-to-end machine learning engineering project designed to predict customer 
 3. Launch the application:
 
 Open Pricing_with_GUI.ipynb in your preferred Jupyter environment (VS Code or Jupyter Lab) and run all cells to spin up the predictive GUI instance.
+
+
