@@ -18,8 +18,8 @@ An end-to-end machine learning engineering project designed to predict customer 
 * **Development Environment:** Jupyter Notebooks
 
 ## 📁 Repository Structure
-* `Pricing_with_GUI.ipynb` - The primary production notebook containing the model architecture, pipeline configuration, and interactive GUI deployment script.
-* `Dataset.csv` - The clean, underlying dataset utilized for model training and cross-validation execution.
+* `Pricing with GUI.ipynb` - The primary production notebook containing the model architecture, pipeline configuration, and interactive GUI deployment script.
+* `Dataset .csv` - The clean, underlying dataset utilized for model training and cross-validation execution.
 * `Visuals/` - Directory containing the final project presentation poster and visual interface run samples.
 
 ## 🔧 How to Build and Run
@@ -27,11 +27,13 @@ An end-to-end machine learning engineering project designed to predict customer 
    ```bash
    git clone https://github.com/WorthySkill/Customer-Churn-Price-Prediction.git
    cd Customer-Churn-Price-Prediction
+   ```
 2. Install the necessary dependencies:
    ```bash
    pip install numpy pandas scikit-learn matplotlib seaborn
+   ```
 3. Launch the application:
 
-Open Pricing_with_GUI.ipynb in your preferred Jupyter environment (VS Code or Jupyter Lab) and run all cells to spin up the predictive GUI instance.
+Open `Pricing with GUI.ipynb` in your preferred Jupyter environment (VS Code or Jupyter Lab) and run all cells to spin up the predictive GUI instance.
 
 
